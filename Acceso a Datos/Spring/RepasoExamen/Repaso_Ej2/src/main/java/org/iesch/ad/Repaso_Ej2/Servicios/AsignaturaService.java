@@ -9,6 +9,8 @@ import org.iesch.ad.Repaso_Ej2.Repositorios.EstudianteRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 public class AsignaturaService {
 
@@ -36,6 +38,35 @@ public class AsignaturaService {
         System.out.println("El estudiante " + estudianteDesmatricular.getNombre() + " se a desmatriculado de " + asignaturaDesmatricular.getNombre());
         System.out.println(estudianteDesmatricular.getAsignaturas());
 
+
+    }
+
+    public List<String> mostrarEstudiantes(Long id){
+
+        return estudianteRepo.estudaintesPorAsignatura(id);
+
+    }
+
+    public List<Asignatura> mostrarAsignatura(Long id){
+
+        return asignaturaRepo.asignaturasPorEstudiante(id);
+
+    }
+
+    public List<Estudiante> verEstudianteNombre(String nombre){
+
+        return estudianteRepo.findByNombreEquals(nombre);
+
+    }
+
+    public List<Asignatura> verAsignaturasDni(String dni){
+
+        return asignaturaRepo.findByEstudiantes_DniEquals(dni);
+    }
+
+    public List<String> asignaturaNumEstudiantes(){
+
+        return asignaturaRepo.AsignaturaYNum();
 
     }
 }

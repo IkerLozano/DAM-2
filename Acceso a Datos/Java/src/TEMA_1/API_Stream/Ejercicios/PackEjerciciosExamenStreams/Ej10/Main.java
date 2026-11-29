@@ -15,7 +15,7 @@ public class Main {
     public static void main(String[] args) {
 
 
-        Path archivo = Path.of("src/TEMA_1.API_Stream/Ejercicios/Ej10_part2/products (1).csv");
+        Path archivo = Path.of("src/TEMA_1/API_Stream/Ejercicios/PackEjerciciosExamenStreams/Ej10/products (1).csv");
 
         List<Productos> productos = new ArrayList<>();
 

@@ -1,5 +1,6 @@
 package org.iesch.ad.Repaso_Ej2;
 
+import jakarta.annotation.Resource;
 import jakarta.transaction.Transactional;
 import org.iesch.ad.Repaso_Ej2.Modelo.Asignatura;
 import org.iesch.ad.Repaso_Ej2.Modelo.Estudiante;
@@ -7,9 +8,11 @@ import org.iesch.ad.Repaso_Ej2.Repositorios.AsignaturaRepo;
 import org.iesch.ad.Repaso_Ej2.Repositorios.EstudianteRepo;
 import org.iesch.ad.Repaso_Ej2.Servicios.AsignaturaService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.PropertySource;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -17,6 +20,7 @@ import java.util.List;
 import java.util.Scanner;
 
 @SpringBootApplication
+@PropertySource(value = "classpath:mi.properties", encoding = "UTF-8")
 public class RepasoEj2Application implements CommandLineRunner {
 
 	@Autowired
@@ -27,6 +31,16 @@ public class RepasoEj2Application implements CommandLineRunner {
 
 	@Autowired
 	AsignaturaService asignaturaService;
+
+
+	@Value("${nombre}")
+	String nombre;
+
+	@Value("${version}")
+	String version;
+
+	@Value("${firma}")
+	String firma;
 
 
 
@@ -40,14 +54,18 @@ public class RepasoEj2Application implements CommandLineRunner {
 
 		Scanner sc = new Scanner(System.in);
 
+		System.out.println(nombre);
+		System.out.println(version);
+		System.out.println(firma);
+/*
 		//INSERTAR
 
 		System.out.println("------CREAR ESTUDIANTES-------");
 
-		Estudiante e1 = Estudiante.builder().nombre("Iker").apellidos("Lozano").dni("14785236").email("ilozanor@iesch.org").build();
+		Estudiante e1 = Estudiante.builder().nombre("Iker").apellidos("Lozano").dni("14785286").email("ilozanor@iesch.org").build();
 		Estudiante e2 = Estudiante.builder().nombre("Ana").apellidos("Garcia").dni("58963147").email("agarcia@iesch.org").build();
 		Estudiante e3 = Estudiante.builder().nombre("Luis").apellidos("Martinez").dni("69147258").email("lmartinez@iesch.org").build();
-		Estudiante e4 = Estudiante.builder().nombre("Maria").apellidos("Perez").dni("41852963").email("mperez@iesch.org").build();
+		Estudiante e4 = Estudiante.builder().nombre("Juanlu").apellidos("Perez").dni("41852963").email("mperez@iesch.org").build();
 		Estudiante e5 = Estudiante.builder().nombre("Carlos").apellidos("Sanchez").dni("85296374").email("csanchez@iesch.org").build();
 		Estudiante e6 = Estudiante.builder().nombre("Juanlu").apellidos("Garcia").dni("85296378").email("juanlu@iesch.org").build();
 
@@ -101,6 +119,68 @@ public class RepasoEj2Application implements CommandLineRunner {
 		System.out.println("-------DESMATRICULAR--------");
 
 		asignaturaService.borrar(7L, 6L);
+
+
+
+		System.out.println("-------CONSUTAR ESTUDIANTES POR ASIGNARURA--------");
+
+		System.out.println("Dime el id de la asignatura");
+		Long id = sc.nextLong();
+
+		asignaturaService.mostrarEstudiantes(id).forEach(System.out::println);
+
+
+
+		System.out.println("-------CONSUTAR ASIGNARURAS ESTUDIANTES POR --------");
+
+		System.out.println("Dime el id del estudiante");
+		Long id = sc.nextLong();
+
+		asignaturaService.mostrarAsignatura(id).forEach(System.out::println);
+
+
+		System.out.println("-------ESTUDIANTES POR NOMBRE--------");
+
+		System.out.println("Dime el nombre del estudiante");
+		String n = sc.nextLine();
+
+		asignaturaService.verEstudianteNombre(n).forEach(System.out::println);
+
+
+
+		System.out.println("-------ASIGNATURAS Y HORAS--------");
+
+		System.out.println("Dime una cantidad de horas");
+		int h = sc.nextInt();
+
+		asignaturaRepo.findByHorasGreaterThan(h).forEach(System.out::println);
+
+
+
+
+		System.out.println("-------ASIGNATURAS POR DNI--------");
+
+		System.out.println("Dime un dni");
+		String dni = sc.nextLine();
+
+		asignaturaService.verAsignaturasDni(dni).forEach(System.out::println);
+
+
+
+		System.out.println("-------ASIGNATURAS Y NUM DE ESTUDIANTES--------");
+
+		asignaturaService.asignaturaNumEstudiantes().forEach(System.out::println);
+
+
+
+
+		System.out.println("-------ESTUDIANTES EN X ASIGNATURAS--------");
+
+		System.out.println("Dime un numero");
+		int num = sc.nextInt();
+
+		estudianteRepo.matriculadosEn(num).forEach(System.out::println);
+*/
 
 	}
 }

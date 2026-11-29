@@ -74,7 +74,7 @@ public class SocioService {
 
                 // Desvinculamos el perfil del socio
                 perfil.setSocio(null);
-                socioYaBorrado.setPerfil(null);
+                //socioYaBorrado.setPerfil(null);
 
                 // Guardamos el perfil sin socio
                 perfilRepo.save(perfil);
