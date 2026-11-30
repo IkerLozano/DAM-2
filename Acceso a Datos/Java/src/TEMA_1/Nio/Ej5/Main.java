@@ -15,7 +15,7 @@ public class Main {
     public static void main(String[] args) throws IOException {
 
 
-        Path archivo = Path.of("src/TEMA_1.Nio/Ej5/Fichero");
+        Path archivo = Path.of("src/TEMA_1.Compartor/Ej5/Fichero");
 
         List<Productos> productos = new ArrayList<>(Arrays.asList(
                 new Productos(1, "Teclado", 35.99, true, 'A'),

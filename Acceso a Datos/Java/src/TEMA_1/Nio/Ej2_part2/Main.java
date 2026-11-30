@@ -10,8 +10,8 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
 
-        Path archivoO = Path.of("src/TEMA_1.Nio/Ej2_part2/Archivo");
-        Path archivoC = Path.of("src/TEMA_1.Nio/Ej2_part2/ArchivoC");
+        Path archivoO = Path.of("src/TEMA_1.Compartor/Ej2_part2/Archivo");
+        Path archivoC = Path.of("src/TEMA_1.Compartor/Ej2_part2/ArchivoC");
 
 
         try (BufferedReader leer = Files.newBufferedReader(archivoO);

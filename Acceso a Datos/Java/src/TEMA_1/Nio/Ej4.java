@@ -20,14 +20,14 @@ public class Ej4 {
         sc.nextLine();
 
 
-        Path destino = Path.of("src/TEMA_1.Nio/" + archivoDestino);
+        Path destino = Path.of("src/TEMA_1.Compartor/" + archivoDestino);
 
         for (int i = 0; i <num ; i++) {
 
             System.out.println("Dime el nombre del archivo " + (i+1));
             String archivoOriginal = sc.nextLine();
 
-            Path origen = Path.of("src/TEMA_1.Nio/" + archivoOriginal);
+            Path origen = Path.of("src/TEMA_1.Compartor/" + archivoOriginal);
 
             if (Files.exists(origen)){
 

@@ -1,6 +1,5 @@
 package TEMA_1.RepasoExamen.Streams.Ej3;
 
-import TEMA_1.Nio.Ej1_part2.Producto;
 
 import java.io.BufferedReader;
 import java.io.IOException;

@@ -5,15 +5,26 @@ import org.iesch.ad.Bloque2_Ej1.Repositorios.PerfilRepo;
 import org.iesch.ad.Bloque2_Ej1.Repositorios.SocioRepo;
 import org.iesch.ad.Bloque2_Ej1.Servicios.SocioService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.PropertySource;
 
 import java.time.LocalDate;
 import java.util.Scanner;
 
 @SpringBootApplication
+@PropertySource(value = "classpath:mi.properties", encoding = "UTF-8")
 public class Bloque2Ej1Application implements CommandLineRunner {
+
+	@Value("${nombre}")
+	String nombre;
+
+	@Value("${firma}")
+	String firma;
+
+
 
 
 	@Autowired
@@ -35,6 +46,10 @@ public class Bloque2Ej1Application implements CommandLineRunner {
 
 	@Override
 	public void run(String... args) throws Exception {
+
+		System.out.println(nombre);
+		System.out.println(firma);
+
 
 		Scanner in = new Scanner(System.in);
 		while (true) {

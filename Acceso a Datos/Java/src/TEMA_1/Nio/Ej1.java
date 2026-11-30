@@ -11,9 +11,9 @@ public class Ej1 {
 
         int cont = 0;
 
-        Path ruta = Path.of("src/TEMA_1.Nio/Archivo"); //creamos la ruta, puede existir o no
+        Path ruta = Path.of("src/TEMA_1.Compartor/Archivo"); //creamos la ruta, puede existir o no
 
-        try (BufferedReader leer = Files.newBufferedReader(ruta)) { //abre el archivo  que le indicamos en la ruta y cra un BufferedReader, ese BufferedReader se guarda en "leer"
+        try (BufferedReader leer = Files.newBufferedReader(ruta)) { //abre el archivo  que le indicamos en la ruta y crea un BufferedReader, ese BufferedReader se guarda en "leer"
 
             String linea; //aqui guardaremos cada linea que vaya leyendo del archivo, va linea por linea
 

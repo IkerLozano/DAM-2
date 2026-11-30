@@ -62,7 +62,7 @@ public class Main {
 
 
         /*
-            Una vez usemos poll() sobre la lsita elimina los elementos, por es si hacemos un sout de la lista estara vacia
+            Una vez usemos poll() sobre la lista elimina los elementos, por es si hacemos un sout de la lista estara vacia
 
             System.out.println("----");
             System.out.println(pacientes);
