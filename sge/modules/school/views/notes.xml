@@ -1,0 +1,37 @@
+<odoo>
+  <data>
+
+    <!-- explicit list view definition -->
+
+    <!-- Vista en lista -->
+    <record model="ir.ui.view" id="school.notas_list">
+      <field name="name">Notas</field>
+      <field name="model">school.note</field>
+      <field name="arch" type="xml">
+
+        <list>
+          <field name="subject_id" />
+          <field name="student_id" />
+          <field name="note" />
+        </list>
+
+      </field>
+    </record>
+
+
+    <!-- Vista en graph -->
+    <record model="ir.ui.view" id="school.note_graph">
+      <field name="name">Calificaciones</field>
+      <field name="model">school.note</field>
+      <field name="arch" type="xml">
+        <graph string="Historico de notas" type="line">
+          <field name="subject_id" type="row" />
+          <field name="student_id" type="col" />
+          <field name="note" type="measure" />
+        </graph>
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

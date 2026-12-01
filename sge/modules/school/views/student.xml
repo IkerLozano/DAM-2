@@ -1,0 +1,141 @@
+<odoo>
+  <data>
+
+    <!-- explicit list view definition -->
+
+
+    <!-- vista en arbol -->
+    <record model="ir.ui.view" id="school.student_list">
+      <field name="name">Estudiantes</field>
+      <field name="model">school.student</field>
+      <field name="arch" type="xml">
+        <!-- <list decoration-danger="nationality!=68" decoration-info="nationality==68"
+        editable="top">-->
+        <list decoration-danger="anios &lt; 18" decoration-info="anios &gt; 18">
+          <field name="name" />
+          <field name="surname" />
+          <field name="gender" />
+          <field name="nationality" />
+          <field name="dni" />
+        </list>
+      </field>
+    </record>
+
+
+    <!-- vista en formulario -->
+    <record model="ir.ui.view" id="school.student_form">
+      <field name="name">Estudiantes</field>
+      <field name="model">school.student</field>
+      <field name="arch" type="xml">
+
+        <form>
+          <header>
+            <field name="state" widget="statusbar" />
+            <widget name="web_ribbon" title="Aprobado" bg_color="text-bg-success"
+              invisible="not approved or state != '2' " />
+          </header>
+
+          <div>
+            <button name="regenerar_password" class="oe_stat_button" type="object" icon="fa-user"
+              string="Generar contraseña" />
+          </div>
+
+          <group>
+
+
+            <group>
+
+              <separator class="text-muted" string="Datos Personales" />
+              <field name="name" />
+              <field name="surname" />
+              <field name="gender" />
+              <field name="dni" />
+              <field name="birthDay" />
+              <field name="anios" />
+              <field name="nationality" />
+              <field name="state" />
+              <field name="password" />
+
+
+            </group>
+
+
+            <!--<group
+            invisible = "state &lt; 2">-->
+            <group invisible="state != '2' ">
+
+              <separator class="text-muted" string="Datos academicos" />
+              <field name="photo" widget="image" />
+              <field name="level" />
+              <field name="approved" widget="web_ribbon" />
+
+              <field name="note_id" colspan="2" context = "{'default_note' : -1}">
+                <list>
+                  <field name="subject_id"></field>
+                  <field name="note"></field>
+                  <field name="level_subject" />
+                </list>
+                <form>
+                  <group>
+                    <field name="student_level" />
+                    <field name="subject_id" domain = "[('level', '=', student_level)]"/>
+                    <field name="note" />
+                  </group>
+                </form>
+
+              </field>
+
+            </group>
+
+          </group>
+
+        </form>
+
+      </field>
+    </record>
+
+
+    <!-- vista en Kanban -->
+    <record model="ir.ui.view" id="school.student_kanban">
+      <field name="name">Estudiantes</field>
+      <field name="model">school.student</field>
+      <field name="arch" type="xml">
+
+
+        <kanban>
+          <!-- Estos fields se cargan inicialmente y pueden ser utilizados por la lógica del Kanban -->
+          <field name="name" />
+          <field name="id" /> <!-- Es importante añadir el id para el record.id.value posterior -->
+          <field name="photo" />
+
+          <templates>
+            <t t-name="card" class="flex-row">
+              <aside class="o_kanban_aside_full">
+                <field name="photo" widget="image" options="{'img_class': 'o_image_64_contain'}"
+                  alt="Foto del estudiante" />
+              </aside>
+              <main class="ms-2">
+                <div class="fw-bold fs-5">
+                  <field name="name" />
+                  <field name="surname" />
+
+                </div>
+                <div class="text-muted"> ID: <field name="id" />
+                </div>
+
+                <div class="text-muted">
+                  <i class="fa fa-birthday-cake me-2" title="Edad" /> Edad: <field name="anios" />
+                </div>
+              </main>
+            </t>
+          </templates>
+
+        </kanban>
+
+
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

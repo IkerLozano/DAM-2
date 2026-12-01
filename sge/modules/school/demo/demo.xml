@@ -1,0 +1,25 @@
+<odoo>
+  <data>
+
+    <record id="student" model="school.student">
+      <field name="name">Iker</field>
+      <field name="surname">Lopez</field>
+      <field name="birthDay">2000-03-15</field>
+      <field name="gender">2</field>
+      <field name="nationality">22</field>
+    </record>
+
+
+    
+    <record id="student2" model="school.student">
+      <field name="name">Ciro</field>
+      <field name="surname">Garcia</field>
+      <field name="birthDay">2006-03-15</field>
+      <field name="gender">1</field>
+      <field name="nationality">22</field>
+    </record>
+
+  
+
+  </data>
+</odoo>

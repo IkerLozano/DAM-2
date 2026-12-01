@@ -1,0 +1,34 @@
+<odoo>
+  <data>
+
+    <!-- explicit list view definition -->
+
+
+    <record model="ir.ui.view" id="school.course_list">
+      <field name="name">Curso</field>
+      <field name="model">school.course</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name" />
+          <field name="subject_id" />
+          <field name="date_start" />
+          <field name="date_end" />
+        </list>
+      </field>
+    </record>
+
+
+
+    <record model="ir.ui.view" id="school.course_calendar">
+      <field name="name">Curso</field>
+      <field name="model">school.course</field>
+      <field name="arch" type="xml">
+        <calendar string="Calendario escolar" date_start="date_start" date_stop="date_end" color="name">
+          <field name="name" />
+        </calendar>
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

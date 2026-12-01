@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+
+access_school_student_secretaria,school.student,model_school_student,secretaria,1,1,1,1
+access_school_subject_secretaria,school.subject,model_school_subject,secretaria,1,1,1,1
+access_school_teacher_secretaria,school.teacher,model_school_teacher,secretaria,1,1,1,1
+access_school_note_secretaria,school.note,model_school_note,secretaria,1,1,1,1
+access_school_course_secretaria,school.course,model_school_course,secretaria,1,1,1,1
+
+access_school_student_conserje,school.student,model_school_student,conserje,1,0,0,0
+access_school_subject_conserje,school.subject,model_school_subject,conserje,1,0,0,0
+access_school_teacher_conserje,school.teacher,model_school_teacher,conserje,1,0,0,0
+access_school_note_conserje,school.note,model_school_note,conserje,0,0,0,0
+access_school_course_conserje,school.course,model_school_course,conserje,1,0,0,0
+
