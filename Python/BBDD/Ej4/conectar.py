@@ -6,15 +6,14 @@ from PyQt6.QtWidgets import QMainWindow, QApplication, QVBoxLayout, QHBoxLayout,
 
 class MainWindow(QMainWindow, Ui_MainWindow):
     def __init__(self):
-        super(MainWindow, self).__init__()
+        super().__init__()
         self.setupUi(self)
-
-       
+        self.show()
 
         self.setWindowTitle("Conectar BD")
 
         try:
-            self.con = mysql.connector.connect( #con es el nombre de la conexion, pude ser el quequeramos
+            self.con = mysql.connector.connect( # con es el nombre de la conexion, pude ser el quequeramos
                 host="localhost",
                 port=3306,
                 user="root",
@@ -24,45 +23,76 @@ class MainWindow(QMainWindow, Ui_MainWindow):
         except mysql.connector.Error as error:
             print(error)
 
+        self.index = 0
 
-       
+        self.cargarTipos()
+        self.cargarDatos()
 
+        #self.comboBox.currentIndexChanged.connect(self.cargarDatos)
 
-        self.cargardatos()
-        #self.boton.clicked.connect(self.cambiarDatos)
+        self.pushButton.pressed.connect(self.primero)
+        self.pushButton_2.pressed.connect(self.restar)
+        self.pushButton_3.pressed.connect(self.sumar)
+        self.pushButton_4.pressed.connect(self.ultimo)
 
-
-
-        self.show()
-
-
-
-
-    def cargardatos(self):
-        #Creo el cursor
+    def cargarTipos(self):
         cursor = self.con.cursor() 
-        sql="SELECT * FROM piezas"
-        # Ejecuto la consulta con el cursor
-        cursor.execute(sql)
-        # Recojo los resultados
-        resultado=cursor.fetchall()
 
+        sql="select Tipo from tipo"
         
-        # row[0] es la primera columna, row[1] la segunda, etc.
-        # Es obligatorio convertirlo a texto con str() por si es un número
-        self.lineEdit.setText(str(resultado[0][0]))
-        self.lineEdit_2.setText(str(resultado[0][1]))
-        self.lineEdit_3.setText(str(resultado[0][2]))
-        self.lineEdit_4.setText(str(resultado[0][3]))
-        #self.comboBox.addItems(str(resultado[0][4]))
+        cursor.execute(sql)
+
+        self.resultado=cursor.fetchall()
+
+        self.comboBox.addItems(tipo[0] for tipo in self.resultado)
+
+        self.comboBox.setCurrentIndex(0)
+
+        self.cargarDatos()
 
 
 
+
+    def cargarDatos(self):
+        cursor = self.con.cursor() 
+
+        sql="select * from piezas where tipo = %s"
+        
+        cursor.execute(sql,(str(self.comboBox.currentIndex()+1),))
+
+        self.resultado=cursor.fetchall()
+
+        self.index = 0
+        self.actualizarDatos()
+
+
+
+
+    def actualizarDatos(self):
+        self.lineEdit.setText(str(self.resultado[self.index][0]))
+        self.lineEdit_2.setText(str(self.resultado[self.index][1]))
+        self.lineEdit_3.setText(str(self.resultado[self.index][2]))
+        self.lineEdit_4.setText(str(self.resultado[self.index][3]))
+
+
+
+    def sumar(self):
+        self.index+=1
+        self.actualizarDatos()
+
+    def restar(self):
+        self.index-=1
+        self.actualizarDatos()
+
+    def primero(self):
+        self.index=0
+        self.actualizarDatos()
+
+    def ultimo(self):
+        self.index=len(self.resultado)-1
+        self.actualizarDatos()
 
     
-          
-
-
 
 app = QApplication([])
 ventana = MainWindow()
