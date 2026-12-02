@@ -1,21 +1,18 @@
 from modelo.conexion import conectar
 
+def obtener_piezas():
 
-def obtener_piezas(self):
-    con =conectar()
-    cursor = con.cursor()
-    sql="select * from piezas join tipo on tipo.Id=piezas.tipo"
-    cursor.execute(sql)
-    resultado=cursor.fetchall()
-    return resultado
-
-
-def obtener_tipos(self):
     con = conectar()
     cursor = con.cursor()
-    sql="select Tipo from tipo"
+    sql="SELECT * FROM piezas JOIN tipo ON tipo.Id=piezas.tipo"
     cursor.execute(sql)
-    resultado=cursor.fetchall()
+    resultado = cursor.fetchall() 
     return resultado
 
-
+def obtener_tipos():
+    con = conectar()
+    cursor = con.cursor()
+    sql="SELECT * FROM tipo"
+    cursor.execute(sql)
+    resultado = cursor.fetchall()
+    return resultado

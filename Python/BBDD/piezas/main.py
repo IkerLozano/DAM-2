@@ -5,8 +5,6 @@ from controlador.piezas_controlador import Controller
 
 
 
-
-
 app = QApplication([])
 ventana = MainWindow()
 controlador = Controller(ventana)
