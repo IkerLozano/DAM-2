@@ -1,0 +1,59 @@
+<odoo>
+  <data>
+
+    <!--VISTA EN LISTA-->
+    <record id="notas_list" model="ir.ui.view">
+      <field name="name">notas.list</field>
+      <field name="model">school.notas</field>
+      <field name="arch" type="xml">
+        <list decoration-success="nota >= 5" decoration-danger="nota &lt; 5">
+          <field name="nota" sum="Total" />
+          <field name="asignatuta_id" />
+          <field name="estado" />
+        </list>
+      </field>
+    </record>
+
+
+    <!--VISTA EN FORMULARIO-->
+    <record id="notas_form" model="ir.ui.view">
+      <field name="name">notas.form</field>
+      <field name="model">school.notas</field>
+      <field name="arch" type="xml">
+        <form>
+
+          <header>
+            <field name="estado" widget="statusbar" options="{'clickable': '1'}" />
+            <widget name="web_ribbon" title="Aprobado" bg_color="text-bg-success"
+              invisible="estado != '2'" />
+          </header>
+
+          <group string="Datos de la nota" invisible="estado != '2' ">
+            <field name="nota" />
+            <field name="asignatuta_id" domain="[('horas', '>', 50)]" />
+            <field name="estudiante_id" />
+          </group>
+
+        </form>
+      </field>
+    </record>
+
+
+    <!-- VISTA GRAPH -->
+    <record model="ir.ui.view" id="notas_graph">
+      <field name="name">Notas</field>
+      <field name="model">school.notas</field>
+      <field name="arch" type="xml">
+
+        <graph string="Histórico de notas" type="line">
+          <field name="asignatuta_id" type="row" /> <!--agrupa por asignatura-->
+          <field name="estudiante_id" type="col" /> <!--lo organiza por estduiantes, permitiendo comparar las notas de distintos estudiantes.-->
+          <field name="nota" type="measure" /> <!--Indica qué valor numérico se va a representar en el gráfico-->
+        </graph>
+
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

@@ -1,0 +1,71 @@
+<odoo>
+  <data>
+
+
+    <!--VISTA EN LISTA-->
+    <record id="cursos_list" model="ir.ui.view">
+      <field name="name">curos.list</field>
+      <field name="model">school.curso</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="nombre" />
+          <field name="fecha_inicio" />
+          <field name="fecha_fin" />
+        </list>
+      </field>
+    </record>
+
+
+    <!--VISTA EN FORUALRIO-->
+    <record id="curso_form" model="ir.ui.view">
+      <field name="name">curso.form</field>
+      <field name="model">school.curso</field>
+      <field name="arch" type="xml">
+
+        <form>
+
+          <group string="Datos del curso">
+            <field name="nombre" />
+            <field name="fecha_inicio" />
+            <field name="fecha_fin" />
+          </group>
+
+          <separator string="Asignaturas del curso" />
+
+          <!-- LIST ESPECÍFICA DEL ONE2MANY -->
+          <field name="asignaturas_ids" context="{'default_horas': 4}">
+            <list>
+              <field name="nombre" />
+              <field name="horas" />
+            </list>
+          </field>
+
+
+        </form>
+
+      </field>
+    </record>
+
+
+    <!-- VISTA CALENDAR -->
+    <record model="ir.ui.view" id="curso_calendar">
+      <field name="name">Curso</field>
+      <field name="model">school.curso</field>
+      <field name="arch" type="xml">
+
+        <calendar string="Calendario de cursos"
+          date_start="fecha_inicio"
+          date_stop="fecha_fin"
+          color="nombre"> <!--Indica que el valor del campo nombre se usara para diferenciar los colores de los eventos.-->
+
+          <field name="nombre" /> <!--simplemnte informacion del evento-->
+          
+
+        </calendar>
+
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

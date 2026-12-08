@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+
+ 
+    <!-- Action -->
+
+      <!-- estudiantes -->
+    <record id="estudiante_action" model="ir.actions.act_window">
+      <field name="name">Estudiantesssss</field> 
+      <field name="res_model">school.estudiante</field> <!-- Indica qué modelo queremos abrir cuando ejecutemos la acción -->
+      <field name="view_mode">list,form,kanban</field>  <!-- Indica qué tipos de vistas queremos utilizar -->
+    </record>
+
+
+      <!-- cursos -->
+    <record id="cursos_action" model="ir.actions.act_window">
+      <field name="name">Cursos</field> 
+      <field name="res_model">school.curso</field> <!-- Indica qué modelo queremos abrir cuando ejecutemos la acción -->
+      <field name="view_mode">list,form,calendar</field>  <!-- Indica qué tipos de vistas queremos utilizar -->
+    </record>
+
+
+      <!-- asignaturas -->
+    <record id="asignaturas_action" model="ir.actions.act_window">
+      <field name="name">Asignaturas</field> 
+      <field name="res_model">school.asignaturas</field> <!-- Indica qué modelo queremos abrir cuando ejecutemos la acción -->
+      <field name="view_mode">list,form</field>  <!-- Indica qué tipos de vistas queremos utilizar -->
+    </record>
+
+
+        <!-- notas -->
+    <record id="notas_action" model="ir.actions.act_window">
+      <field name="name">Notas</field> 
+      <field name="res_model">school.notas</field> <!-- Indica qué modelo queremos abrir cuando ejecutemos la acción -->
+      <field name="view_mode">list,form,graph</field>  <!-- Indica qué tipos de vistas queremos utilizar -->
+    </record>
+
+
+
+
+    <!-- Menús -->
+
+      <!-- Menu princpial -->
+    <menuitem id="menu_school_root" name="Pruebaaaa"/>
+
+      <!-- submenu estudinates -->
+    <menuitem id="menu_estudiante" name="Estudiantes" parent="menu_school_root" action="estudiante_action"/>
+
+      <!-- submenu cursos -->
+    <menuitem id="menu_cursos" name="Cursos" parent="menu_school_root" action="cursos_action"/>
+
+    
+      <!-- submenu asignaturas -->
+    <menuitem id="menu_asignaturas" name="Asignaturas" parent="menu_school_root" action="asignaturas_action"/>
+
+      <!-- submenu notas -->
+    <menuitem id="menu_notas" name="Notas" parent="menu_school_root" action="notas_action"/>
+
+  </data>
+</odoo>

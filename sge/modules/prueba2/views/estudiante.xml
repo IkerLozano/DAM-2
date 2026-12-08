@@ -1,0 +1,127 @@
+<odoo>
+  <data>
+
+
+    <!--VISTA EN LISTA-->
+    <record id="estudiante_list" model="ir.ui.view">
+      <field name="name">estudiante.list</field>
+      <field name="model">school.estudiante</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="nombre" />
+          <field name="apellido" />
+          <field name="edad" />
+        </list>
+      </field>
+    </record>
+
+
+    <!--VISTA
+    EN FORMULARIO-->
+    <record id="estudiante_form" model="ir.ui.view">
+      <field name="name">estudiante.form</field>
+      <field name="model">school.estudiante</field>
+      <field name="arch" type="xml">
+        <form>
+
+          <header>
+            <button name="regenerar_contrasena" type="object">Regenerar contraseña</button>
+          </header>
+
+          <group>
+
+
+            <group>
+              <separator class="text-muted" string="Datos Personales" />
+              <field name="nombre" />
+              <field name="apellido" />
+              <field name="dni" />
+              <field name="edad" />
+              <field name="contrasena" />
+              <field name="foto" widget="image" />
+            </group>
+
+            <group string="Datos académicos">
+              <field name="fecha_nacimiento" />
+              <field name="asignaturas_ids" />
+            </group>
+
+
+            <!--pestañas-->
+            <notebook>
+
+              <page string="Asignaturas">
+                <field name="asignaturas_ids" />
+              </page>
+
+              <page string="Información adicional">
+                <field name="dni" />
+              </page>
+
+            </notebook>
+
+          </group>
+
+        </form>
+      </field>
+    </record>
+
+
+    <!--VISTA EN KANBAN-->
+    <record model="ir.ui.view" id="estudiante_kanban">
+      <field name="name">Estudiantes</field>
+      <field name="model">school.estudiante</field>
+      <field name="arch" type="xml">
+
+        <kanban>
+
+          <!--Aqui se indican los campos que va a tener cada tarjeta-->
+          <field name="nombre" />
+          <field name="apellido" />
+          <field name="id" />
+          <field name="edad" />
+          <field name="dni" />
+          <field name="foto" widget="image" />
+
+
+          <!--Crear la plantilla de las tarjetas-->
+          <templates>
+            <t t-name="card" class="flex-row">
+
+              <!--Aqui se mete la imagen-->
+              <aside class="o_kanban_aside_full">
+                <field name="foto"
+                  widget="image"
+                  options="{'img_class': 'o_image_64_contain'}"
+                  alt="Foto del estudiante" /> <!--este texto no sale en ningun lado-->
+              </aside>
+
+
+              <!--Agrupar los datos principales-->
+              <main class="ms-2">
+
+                <div class="fw-bold fs-5">
+                  <field name="nombre" />
+                  <field name="apellido" />
+                </div>
+
+                <div class="text-muted"> ID: <field name="id" /> </div>
+
+                <div class="text-muted">
+                  <i class="fa fa-birthday-cake me-2" title="Edad" /> Edad: <field name="edad" />
+                </div>
+
+                <div class="text-muted"> DNI: <field name="dni" /></div>
+
+              </main>
+
+            </t>
+          </templates>
+        </kanban>
+
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

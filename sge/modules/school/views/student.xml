@@ -60,8 +60,7 @@
             </group>
 
 
-            <!--<group
-            invisible = "state &lt; 2">-->
+            <!--<group invisible = "state &lt; 2">-->
             <group invisible="state != '2' ">
 
               <separator class="text-muted" string="Datos academicos" />

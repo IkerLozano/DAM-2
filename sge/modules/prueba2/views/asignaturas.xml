@@ -1,0 +1,18 @@
+<odoo>
+  <data>
+
+    <record id="asignaturas_list" model="ir.ui.view">
+      <field name="name">asignaturas.list</field>
+      <field name="model">school.asignaturas</field>
+      <field name="arch" type="xml">
+        <list>
+            <field name="nombre"/>
+            <field name="horas"/>
+            <field name="curso_id"/>
+        </list>
+      </field>
+    </record>
+
+
+  </data>
+</odoo>
