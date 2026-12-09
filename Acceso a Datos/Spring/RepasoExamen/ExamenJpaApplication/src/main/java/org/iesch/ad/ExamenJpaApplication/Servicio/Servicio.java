@@ -67,6 +67,8 @@ public class Servicio {
 
         }
 
+        //hacer que si hay empleados no se borre
+
     }
 
     public List<Empleado> empleadosSalarioMayor(Double sal) {
