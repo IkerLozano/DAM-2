@@ -1,6 +1,8 @@
 import 'package:api_rest2/model/personaje.dart';
+import 'package:api_rest2/presentation/screens/cars_screens.dart';
 import 'package:api_rest2/presentation/screens/detail_screen.dart';
 import 'package:api_rest2/presentation/screens/home_screen.dart';
+import 'package:api_rest2/presentation/screens/main_screen.dart';
 import 'package:api_rest2/provider/rickmarty_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -18,9 +20,24 @@ void main() => runApp(
 final GoRouter _router = GoRouter(
   routes: [
     GoRoute(
-      path: '/',
+      path: "/cars",
+      builder: (context, state) {
+        return CarsScreens();
+      },
+    ),
+
+    GoRoute(
+      path: "/home",
       builder: (context, state) {
         return HomeScreen();
+      },
+    ),
+
+
+    GoRoute(
+      path: '/',
+      builder: (context, state) {
+        return MainScreen();
       },
 
       //aqui metemos las paginas que tengams
@@ -29,7 +46,7 @@ final GoRouter _router = GoRouter(
           path: 'detalle',
           builder: (context, state) {
             final personaje = state.extra as Personaje;
-            return DetailScreen(personaje: personaje,);
+            return DetailScreen(personaje: personaje);
           },
         ),
       ],
