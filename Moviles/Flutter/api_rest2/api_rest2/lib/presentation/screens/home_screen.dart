@@ -98,15 +98,15 @@ class ListaPersonajes extends StatelessWidget {
                 children: [
                   Expanded(
                     child: Hero(
-                      
                       tag: personaje.id!,
                       child: FadeInImage(
                         placeholder: AssetImage("assets/portal.gif"),
                         image: NetworkImage(personaje.image!),
+                        
                       ),
+
                     ),
                   ),
-
                   Text(
                     personaje.name!,
                     style: TextStyle(fontSize: 16, overflow: .ellipsis),
