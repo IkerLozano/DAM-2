@@ -26,4 +26,9 @@ public class Asignatura {
     @ManyToMany(mappedBy = "asignaturas", fetch = FetchType.EAGER)
     @ToString.Exclude
     List<Estudiante> estudiantes;
+
+    @JoinTable(
+            joinColumns = ,
+            inverseJoinColumns =
+    )
 }
