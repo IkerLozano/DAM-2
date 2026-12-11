@@ -94,6 +94,8 @@ class Controller:
         self.v.campo5.setCurrentIndex(-1)
         self.v.guaradr.setDisabled(False)
 
+        
+
 
     def guardar(self):
 

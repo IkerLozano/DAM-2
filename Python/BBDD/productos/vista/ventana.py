@@ -1,6 +1,6 @@
 import sys
 from PyQt6.QtWidgets import QMainWindow
-from vista.ventana_ui import Ui_MainWindow
+from vista.ventana2 import Ui_MainWindow
 
 class MainWindow(QMainWindow, Ui_MainWindow):
 
