@@ -39,6 +39,7 @@ public class Servicio {
 
     public void asignarDesarrollador(Long idProyecto, Long idDesarrollador) {
 
+
         Optional<Proyecto> p = proyectoRepo.findById(idProyecto);
         Optional<Desarrollador> d = desarolladorRepo.findById(idDesarrollador);
 
@@ -57,6 +58,31 @@ public class Servicio {
         }else {
             System.out.println("O el proyecto el desarollador no existen");
         }
+
+
+/*
+        Proyecto p = proyectoRepo.findById(idProyecto).orElseThrow(() -> new IllegalArgumentException("no existe"));
+        Desarrollador d = desarolladorRepo.findById(idDesarrollador).orElseThrow(() -> new IllegalArgumentException("No existe"));
+
+
+        if (p.isPresent() && d.isPresent()){
+
+            Desarrollador d2 = d.get();
+            Proyecto p2 = p.get();
+
+            d2.setProyectos(List.of(p2));
+            p2.setDesarrolladors(List.of(d2));
+
+            desarolladorRepo.save(d2);
+            proyectoRepo.save(p2);
+
+
+        }else {
+
+            throw new IllegalArgumentException("no existe");
+
+        }
+*/
 
     }
 

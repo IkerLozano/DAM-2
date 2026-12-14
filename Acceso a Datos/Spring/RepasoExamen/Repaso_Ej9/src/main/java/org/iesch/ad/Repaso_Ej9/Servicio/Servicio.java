@@ -91,7 +91,7 @@ public class Servicio {
 
     public List<Empleado> listarEmpleadosConDepartamento() {
 
-        return empleadoRepo.findAll();
+        return empleadoRepo.empleadoConDep();
     }
 
     public void borrarEmpleado(Long idEmp) {

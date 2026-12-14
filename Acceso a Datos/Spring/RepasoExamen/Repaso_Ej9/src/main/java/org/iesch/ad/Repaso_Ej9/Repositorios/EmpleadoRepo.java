@@ -2,6 +2,7 @@ package org.iesch.ad.Repaso_Ej9.Repositorios;
 
 
 import org.iesch.ad.Repaso_Ej9.Modelo.Empleado;
+import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -17,6 +18,7 @@ public interface EmpleadoRepo extends JpaRepository<Empleado, Long> {
 
     List<Empleado> findByDepartamento_NombreEquals(String dep);
 
-    //Query("SELECT e.nombre, d.nombre FROM Empleado e JOIN e.departamento d")
-    //ist<String> empleadoConDep();
+    @EntityGraph(attributePaths = "departamento")
+    @Query("SELECT e.nombre FROM Empleado e JOIN e.departamento d")
+    List<Empleado> empleadoConDep();
 }

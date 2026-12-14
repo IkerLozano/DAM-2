@@ -4,14 +4,24 @@ import org.iesch.ad.Repaso_Ej8.Repositorios.DesarolladorRepo;
 import org.iesch.ad.Repaso_Ej8.Repositorios.ProyectoRepo;
 import org.iesch.ad.Repaso_Ej8.Servicio.Servicio;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.PropertySource;
 
 import java.util.Scanner;
 
 @SpringBootApplication
+@PropertySource(value = "classpath:mi.properties", encoding = "UTF-8")
 public class RepasoEj8Application implements CommandLineRunner {
+
+	@Value("${nombre}")
+	String nombre;
+
+	@Value("${fecha}")
+	String fecha;
+
 
 
 	@Autowired
@@ -32,6 +42,9 @@ public class RepasoEj8Application implements CommandLineRunner {
 	public void run(String... args) throws Exception {
 
 		Scanner in = new Scanner(System.in);
+
+		System.out.println(nombre);
+		System.out.println(fecha);
 
 		while (true) {
 
