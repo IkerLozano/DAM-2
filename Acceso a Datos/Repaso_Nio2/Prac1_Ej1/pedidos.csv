@@ -1,0 +1,12 @@
+ID_PEDIDO;CLIENTE;CATEGORIA;IMPORTE;ESTADO;ARTICULOS
+PED-101;Ana Gómez;Electrónica;320.50;ENTREGADO;Monitor 27"|Cable HDMI|Soporte VESA
+PED-102;Luis Pérez;Hogar;85.00;PENDIENTE;Cafetera Italiana|Tazas Cristal
+PED-103;Ana Gómez;Informática;1150.00;ENTREGADO;Portátil i7|Ratón Inalámbrico|Mochila
+ORD-999;Error Datos;Electrónica;50.00;PENDIENTE;Cargador USB
+PED-104;Marta Ruiz;Electrónica;145.90;PENDIENTE;Auriculares Bluetooth|Funda Silicona
+PED-105;Carlos Díaz;Libros;42.00;ENTREGADO;Clean Code|Java Efectivo
+PED-106;Luis Pérez;Electrónica;499.00;ENTREGADO;Tablet 11"|Lápiz Óptico|Funda Silicona
+PED-107;Elena Soto;Hogar;210.00;PENDIENTE;Aspirador Mano|Filtros HEPA
+PED-108;Marta Ruiz;Informática;89.95;CANCELADO;Teclado Mecánico|Alfombrilla XL
+PED-109;Carlos Díaz;Electrónica;199.99;PENDIENTE;Smartwatch|Correa Deportiva|Cargador USB
+PED-110;Ana Gómez;Hogar;60.00;ENTREGADO;Lámpara Escritorio|Bombilla LED
