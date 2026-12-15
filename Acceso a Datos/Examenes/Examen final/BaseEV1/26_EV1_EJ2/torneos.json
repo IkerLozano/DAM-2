@@ -1,0 +1,47 @@
+[
+  {
+    "_id": 1,
+    "nombre": "Copa Invierno PC",
+    "juego": "Valorant",
+    "premio_euros": 1500,
+    "activo": true,
+    "modos": ["competitivo", "eliminacion"],
+    "participantes": [
+      { "alias": "alex_99", "pais": "España", "puntos": 120, "victorias": 4 },
+      { "alias": "marta_g", "pais": "España", "puntos": 95, "victorias": 3 }
+    ]
+  },
+  {
+    "_id": 2,
+    "nombre": "Liga Primavera",
+    "juego": "FIFA 26",
+    "premio_euros": 800,
+    "activo": false,
+    "modos": ["amistoso", "liga"],
+    "participantes": [
+      { "alias": "carlos_d", "pais": "México", "puntos": 140, "victorias": 5 },
+      { "alias": "lucas_r", "pais": "Argentina", "puntos": 60, "victorias": 1 },
+      { "alias": "sofia_m", "pais": "España", "puntos": 110, "victorias": 4 }
+    ]
+  },
+  {
+    "_id": 3,
+    "nombre": "Desafío Indie",
+    "juego": "Hades",
+    "premio_euros": 500,
+    "activo": true,
+    "modos": ["speedrun"],
+    "participantes": [
+      { "alias": "elena_s", "pais": "España", "puntos": 180, "victorias": 6 }
+    ]
+  },
+  {
+    "_id": 4,
+    "nombre": "Torneo Abierto Verano",
+    "juego": "Apex Legends",
+    "premio_euros": 2500,
+    "activo": true,
+    "modos": ["competitivo", "squads"],
+    "participantes": []
+  }
+]

@@ -1,0 +1,80 @@
+<odoo>
+  <data>
+      <record id='subjectsegundo0' model = 'school.subject'>
+          <field name = 'name'>Servicios de red e Internet.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo1' model = 'school.subject'>
+          <field name = 'name'>Implantación de aplicaciones Web.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo2' model = 'school.subject'>
+          <field name = 'name'>Administración de sistemas gestores de bases de datos.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo3' model = 'school.subject'>
+          <field name = 'name'>Seguridad y alta disponibilidad.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo4' model = 'school.subject'>
+          <field name = 'name'>Empresa e iniciativa emprendedora.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo5' model = 'school.subject'>
+          <field name = 'name'>Administración de sistemas operativos.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo6' model = 'school.subject'>
+          <field name = 'name'>Programación de servicios y procesos.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo7' model = 'school.subject'>
+          <field name = 'name'>Programación multimedia y dispositivos móviles.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo8' model = 'school.subject'>
+          <field name = 'name'>Acceso a datos.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo9' model = 'school.subject'>
+          <field name = 'name'>Sistemas de gestión empresarial.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo10' model = 'school.subject'>
+          <field name = 'name'>Desarrollo de interfaces.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo11' model = 'school.subject'>
+          <field name = 'name'>Desarrollo web en entorno servidor.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo12' model = 'school.subject'>
+          <field name = 'name'>Despliegue de aplicaciones web.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo13' model = 'school.subject'>
+          <field name = 'name'>Desarrollo Web en entorno cliente.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo14' model = 'school.subject'>
+          <field name = 'name'>Diseño de interfaces Web.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo15' model = 'school.subject'>
+          <field name = 'name'>Lengua extranjera profesional: inglés 2.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo16' model = 'school.subject'>
+          <field name = 'name'>Sistemas operativos en red.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo17' model = 'school.subject'>
+          <field name = 'name'>Seguridad Informática.</field>
+          <field name = 'level'>2</field>
+      </record>
+      <record id='subjectsegundo18' model = 'school.subject'>
+          <field name = 'name'>Servicios en red.</field>
+          <field name = 'level'>2</field>
+      </record>
+  </data>
+</odoo>

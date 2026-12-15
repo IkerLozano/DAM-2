@@ -22,10 +22,23 @@ class student(models.Model):
     note_id = fields.One2many('school.note', 'student_id')
     #subject_id = fields.Many2many('school.subject')
     photo = fields.Image(max_width = 200, max_height = 150)
-    anios = fields.Integer(compute='_calcularAnios', help='Campo calculado para la edad')#indico que es un campo calculado
-    nationality = fields.Many2one('res.country', default=68) #parq un estudiante sol tenga una nacionalidad
+    anios = fields.Integer(compute='_calcularAnios', help='Campo calculado para la edad', store=True)#indico que es un campo calculado
     approved = fields.Boolean(default=False)
     password = fields.Char()
+
+   
+    def _get_default_country(self):
+        codigo = self.env.company.country_id.code
+        country = self.env["res.country"].search([("code", "=", codigo)])
+
+        return country
+
+    #nationality = fields.Many2one('res.country', default=68) #parq un estudiante sol tenga una nacionalidad
+    nationality = fields.Many2one('res.country', default=_get_default_country,) #parq un estudiante sol tenga una nacionalidad
+    
+    province = fields.Many2one('res.country.state', domain="[('country_id', '=?', nationality)]",)
+    #esto de provincia de nacionalidad
+
 
     level = fields.Selection([('1', 'Primero'), ('2', 'Segundo')])
 

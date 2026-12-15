@@ -1,0 +1,7 @@
+[
+  { "_id": 101, "nick": "Vortex", "rol": "Duelista", "salario": 2800, "equipo_id": "EQ-1", "activo": true },
+  { "_id": 102, "nick": "Kira", "rol": "Soporte", "salario": 2400, "equipo_id": "EQ-1", "activo": true },
+  { "_id": 103, "nick": "Zero", "rol": "IGL", "salario": 3100, "equipo_id": "EQ-2", "activo": false },
+  { "_id": 104, "nick": "Blaze", "rol": "Duelista", "salario": 3500, "equipo_id": "EQ-3", "activo": true },
+  { "_id": 105, "nick": "Nyx", "rol": "Francotirador", "salario": 2900, "equipo_id": "EQ-3", "activo": true }
+]

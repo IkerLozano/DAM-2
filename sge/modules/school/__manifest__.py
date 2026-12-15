@@ -34,6 +34,10 @@ Herramienta que permite gestionar datos de un colegio
     # only loaded in demonstration mode
     'demo': [
         'demo/demo.xml',
+        'demo/primero.xml',
+        'demo/segundo.xml',
+        'demo/primeroAlumno.xml',
+        'demo/segundoAlumno.xml',
     ],
 }
 

@@ -1,0 +1,5 @@
+[
+  { "_id": "EQ-1", "nombre": "Team Fenix", "region": "EU", "presupuesto": 50000 },
+  { "_id": "EQ-2", "nombre": "Titanes Gaming", "region": "LATAM", "presupuesto": 32000 },
+  { "_id": "EQ-3", "nombre": "Nova Esports", "region": "EU", "presupuesto": 75000 }
+]

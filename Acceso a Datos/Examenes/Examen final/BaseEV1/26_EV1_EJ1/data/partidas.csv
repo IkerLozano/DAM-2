@@ -1,0 +1,17 @@
+id_partida;hora;jugador;juego;genero;plataforma;duracion_min;puntuacion;modo_online;logro_desbloqueado
+P-2026-001;22:15:00;alex_99;Elden Ring;RPG;PC;145;8400;true;true
+P-2026-002;23:40:00;marta_g;Valorant;Shooter;PC;55;3200;true;false
+P-2026-003;16:20:00;carlos_d;FIFA 26;Deportes;PS5;30;1500;true;false
+P-2026-004;01:30:00;alex_99;Elden Ring;RPG;PC;190;9800;false;true
+P-2026-005;18:10:00;lucia_v;Zelda TOTK;Aventura;Switch;120;6100;false;true
+P-2026-006;21:05:00;marta_g;Valorant;Shooter;PC;65;4100;true;true
+P-2026-007;23:50:00;carlos_d;Call of Duty;Shooter;PS5;80;5300;true;true
+P-2026-008;11:45:00;elena_s;Mario Kart 8;Carreras;Switch;40;2800;false;false
+P-2026-009;20:30:00;alex_99;Cyberpunk 2077;RPG;PC;160;8900;false;true
+P-2026-010;02:15:00;marta_g;Apex Legends;Shooter;PC;70;4700;true;false
+P-2026-011;17:00:00;lucia_v;Animal Crossing;Simulacion;Switch;95;1200;false;false
+P-2026-012;22:45:00;carlos_d;FIFA 26;Deportes;PS5;45;2100;true;true
+P-2026-013;19:20:00;elena_s;Zelda TOTK;Aventura;Switch;110;5900;false;true
+P-2026-014;23:10:00;alex_99;The Witcher 3;RPG;PC;135;7600;false;false
+P-2026-015;00:45:00;carlos_d;Call of Duty;Shooter;Xbox;90;6200;true;true
+P-2026-016;15:30:00;lucia_v;Mario Kart 8;Carreras;Switch;50;3100;true;false
