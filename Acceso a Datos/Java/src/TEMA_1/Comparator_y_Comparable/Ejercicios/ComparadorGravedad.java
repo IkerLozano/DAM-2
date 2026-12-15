@@ -17,6 +17,9 @@ public class ComparadorGravedad implements Comparator<Paciente> {
         return resultado;
     }
 
+
+
+
     /*
         En caso de que la compracion de gravedad sea igual (0) comparara con la hora de llegada
      */
