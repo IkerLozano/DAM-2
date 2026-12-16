@@ -45,7 +45,7 @@ public class Servicio {
 
         for (String g : generos){
 
-            if (genero.equalsIgnoreCase(g)){
+            if (genero.contains(g)){
 
                 estudioRepo.save(e);
                 videojuegoRepo.save(v);
