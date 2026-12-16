@@ -1,14 +1,17 @@
 <odoo>
     <data>
+
 <!--
-          <record id="object0" model="prueba2.prueba2">
-            <field name="name">Object 0</field>
-            <field name="value">0</field>
+          <record id="estudiante" model="school.estudiante">
+            <field name="nombre">Pascualix</field>
+            <field name="apellido">Perez</field>
+            <field name="dni">12365478P</field>
+            <field name="fecha_nacimiento">2007-10-10</field>
           </record>
 
-          <record id="object1" model="prueba2.prueba2">
-            <field name="name">Object 1</field>
-            <field name="value">10</field>
+          <record id="asignatura" model="school.asignaturas">
+            <field name="nombre">MME</field>
+            <field name="horas">60</field>
           </record>
 
           <record id="object2" model="prueba2.prueba2">
