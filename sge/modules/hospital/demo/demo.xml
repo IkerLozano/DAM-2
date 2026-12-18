@@ -1,0 +1,104 @@
+<odoo>
+  <data>
+
+    <!--PACIENTES-->
+    <record id="paciente2" model="hospital.pacientes">
+      <field name="nombre">Laura</field>
+      <field name="apellido">Gomez Ruiz</field>
+      <field name="direccion">Calle Mayor 12</field>
+      <field name="poblacion">Teruel</field>
+      <field name="provincia">Teruel</field>
+      <field name="codigo_postal">44001</field>
+      <field name="telefono">612345678</field>
+      <field name="fecha_nacimiento">1995-04-12</field>
+    </record>
+
+    <record id="paciente3" model="hospital.pacientes">
+      <field name="nombre">Carlos</field>
+      <field name="apellido">Martinez Lopez</field>
+      <field name="direccion">Avenida Aragon 25</field>
+      <field name="poblacion">Zaragoza</field>
+      <field name="provincia">Zaragoza</field>
+      <field name="codigo_postal">50003</field>
+      <field name="telefono">623456789</field>
+      <field name="fecha_nacimiento">1988-09-23</field>
+    </record>
+
+    <record id="paciente4" model="hospital.pacientes">
+      <field name="nombre">Marta</field>
+      <field name="apellido">Sanchez Perez</field>
+      <field name="direccion">Calle San Juan 8</field>
+      <field name="poblacion">Huesca</field>
+      <field name="provincia">Huesca</field>
+      <field name="codigo_postal">22002</field>
+      <field name="telefono">634567890</field>
+      <field name="fecha_nacimiento">2001-02-15</field>
+    </record>
+
+    <record id="paciente5" model="hospital.pacientes">
+      <field name="nombre">David</field>
+      <field name="apellido">Fernandez Martin</field>
+      <field name="direccion">Calle del Sol 17</field>
+      <field name="poblacion">Alcañiz</field>
+      <field name="provincia">Teruel</field>
+      <field name="codigo_postal">44600</field>
+      <field name="telefono">645678901</field>
+      <field name="fecha_nacimiento">1976-11-30</field>
+    </record>
+
+    <record id="paciente6" model="hospital.pacientes">
+      <field name="nombre">Elena</field>
+      <field name="apellido">Romero Diaz</field>
+      <field name="direccion">Calle Nueva 31</field>
+      <field name="poblacion">Calatayud</field>
+      <field name="provincia">Zaragoza</field>
+      <field name="codigo_postal">50300</field>
+      <field name="telefono">656789012</field>
+      <field name="fecha_nacimiento">1992-07-08</field>
+    </record>
+
+
+    
+    <!--MEDICOS-->
+    <record id="medico2" model="hospital.medicos">
+      <field name="nombre">Antonio</field>
+      <field name="apellido">Garcia Lopez</field>
+      <field name="telefono">611234567</field>
+      <field name="especialidad">Cardiologia</field>
+      <field name="numColegiado">MED001</field>
+    </record>
+
+    <record id="medico3" model="hospital.medicos">
+      <field name="nombre">Isabel</field>
+      <field name="apellido">Martinez Ruiz</field>
+      <field name="telefono">622345678</field>
+      <field name="especialidad">Pediatria</field>
+      <field name="numColegiado">MED002</field>
+    </record>
+
+    <record id="medico4" model="hospital.medicos">
+      <field name="nombre">Javier</field>
+      <field name="apellido">Sanchez Moreno</field>
+      <field name="telefono">633456789</field>
+      <field name="especialidad">Traumatologia</field>
+      <field name="numColegiado">MED003</field>
+    </record>
+
+    <record id="medico5" model="hospital.medicos">
+      <field name="nombre">Carmen</field>
+      <field name="apellido">Fernandez Gil</field>
+      <field name="telefono">644567890</field>
+      <field name="especialidad">Dermatologia</field>
+      <field name="numColegiado">MED004</field>
+    </record>
+
+    <record id="medico6" model="hospital.medicos">
+      <field name="nombre">Miguel</field>
+      <field name="apellido">Perez Torres</field>
+      <field name="telefono">655678901</field>
+      <field name="especialidad">Neurologia</field>
+      <field name="numColegiado">MED005</field>
+    </record>
+
+  </data>
+</odoo>

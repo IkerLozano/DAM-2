@@ -1,0 +1,36 @@
+<odoo>
+    <data>
+
+
+        <!--VISTA EN LISTA (ARBOL)-->
+        <record id="diagnostico_list" model="ir.ui.view">
+            <field name="name">diagnosticos.list</field>
+            <field name="model">hospital.diagnostico</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="diagnostico" />
+                </list>
+            </field>
+        </record>
+
+
+        <!-- VISTA GRAPH -->
+        <record model="ir.ui.view" id="diagnostico_graph">
+            <field name="name">Diagnostico</field>
+            <field name="model">hospital.diagnostico</field>
+            <field name="arch" type="xml">
+
+                <graph string="distribución de los diagnósticos, por médicos" type="line">
+                    <field name="diagnostico" type="row" /> <!--agrupapor medicos-->
+                    <field name="medicos_id" type="col" /> <!--lo
+                    organiza por estduiantes, permitiendo comparar las notas de distintos
+                    estudiantes.-->
+                   
+                </graph>
+
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

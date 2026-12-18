@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hospital_ingresos,hospital.ingresos,model_hospital_ingresos,base.group_user,1,1,1,1
+access_hospital_medicos,hospital.medicos,model_hospital_medicos,base.group_user,1,1,1,1
+access_hospital_pacientes,hospital.pacientes,model_hospital_pacientes,base.group_user,1,1,1,1
+access_hospital_diagnostico,hospital.diagnostico,model_hospital_diagnostico,base.group_user,1,1,1,1
+access_hospital_habitacion,hospital.habitacion,model_hospital_habitacion,base.group_user,1,1,1,1

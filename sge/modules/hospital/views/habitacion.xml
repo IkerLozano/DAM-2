@@ -1,0 +1,19 @@
+<odoo>
+    <data>
+
+
+        <!--VISTA EN LISTA (ARBOL)-->
+        <record id="habitacion_list" model="ir.ui.view">
+            <field name="name">habitacion.list</field>
+            <field name="model">hospital.habitacion</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="cod"/> 
+                    <field name="dispinoble" />
+                </list>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

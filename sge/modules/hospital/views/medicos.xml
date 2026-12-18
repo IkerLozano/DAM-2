@@ -1,0 +1,94 @@
+<odoo>
+    <data>
+
+
+        <!--VISTA EN LISTA (ARBOL)-->
+        <record id="medicos_list" model="ir.ui.view">
+            <field name="name">medicos.list</field>
+            <field name="model">hospital.medicos</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="nombre" />
+                    <field name="apellido" />
+                    <field name="especialidad" />
+                    <field name="diagnostico_id"/>
+                </list>
+            </field>
+        </record>
+
+
+        <!--VISTA
+        EN KANBAN-->
+        <record model="ir.ui.view" id="medicos_kanban">
+            <field name="name">Medicos</field>
+            <field name="model">hospital.medicos</field>
+            <field name="arch" type="xml">
+
+
+                <kanban>
+
+
+                    <!--Aquí
+                    se indican los campos que va a tener cada tarjeta-->
+                    <field name="nombre" />
+                    <field name="apellido" />
+                    <field name="telefono" />
+                    <field name="especialidad" />
+                    <field name="num_colegiado" />
+                    <field name="foto" widget="image" />
+
+
+                    <!--Crear
+                    la plantilla de las tarjetas-->
+                    <templates>
+                        <t t-name="card" class="flex-row">
+
+
+                            <!--Aquí
+                            se mete la imagen-->
+                            <aside class="o_kanban_aside_full">
+                                <field name="foto"
+                                    widget="image"
+                                    options="{'img_class': 'o_image_64_contain'}"
+                                    alt="Foto del estudiante" /> <!--este
+                                texto no sale en ningun lado-->
+                            </aside>
+
+
+                            <!--Agrupar
+                            los datos principales-->
+                            <main class="ms-2">
+
+
+                                <div class="fw-bold fs-5">
+                                    <field name="nombre" />
+                                    <field name="apellido" />
+                                </div>
+
+
+                                <div class="text-muted"> ID: <field name="id" /></div>
+
+
+                                <div class="text-muted">
+                                    <i title="num_colegiado" /> Numero Colegiado: <field
+                                        name="num_colegiado" />
+                                </div>
+
+
+                                <div class="text-muted"> Especialidad: <field name="especialidad" /></div>
+
+
+                            </main>
+
+
+                        </t>
+                    </templates>
+                </kanban>
+
+
+            </field>
+        </record>
+
+
+    </data>
+</odoo>

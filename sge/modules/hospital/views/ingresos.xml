@@ -1,0 +1,51 @@
+<odoo>
+    <data>
+
+
+        <!--VISTA EN LISTA (ARBOL)-->
+        <record id="ingresos_list" model="ir.ui.view">
+            <field name="name">ingresos.list</field>
+            <field name="model">hospital.ingresos</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="num_habitacion" /> <!-- domain="[('num_habitacion', '!=',
+                    'num_habitacion')]"-->
+                    <field name="cama" />
+                    <field name="habitacion_id" domain="[('dispinoble', '=', True)]" />
+                </list>
+            </field>
+        </record>
+
+
+        <!-- VISTA EN FORMULARIO -->
+        <record id="ingresos_form" model="ir.ui.view">
+            <field name="name">ingresos.form</field>
+            <field name="model">hospital.ingresos</field>
+            <field name="arch" type="xml">
+                <form>
+
+                    <group>
+
+                        <group string="Datos del ingreso">
+                            <field name="num_habitacion" />
+                            <field name="cama" />
+                            <field name="habitacion_id" domain="[('dispinoble', '=', True)]" />
+                            <field name="fecha_ingreso" />
+                            <field name="fecha_alta" />
+                        </group>
+
+                        <group string="Información adicional">
+                            <field name="pacientes_ids" />
+                            <field name="medicos_ids" />
+                            <field name="sintomas" />
+                            <field name="activo" />
+                        </group>
+                        
+                    </group>
+
+                </form>
+            </field>
+        </record>
+
+    </data>
+</odoo>

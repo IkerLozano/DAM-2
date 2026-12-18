@@ -1,0 +1,63 @@
+<odoo>
+    <data>
+
+
+        <!--VISTA EN LISTA (ARBOL)-->
+        <record id="pacientes_list" model="ir.ui.view">
+            <field name="name">pacientes.list</field>
+            <field name="model">hospital.pacientes</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="nombre" />
+                    <field name="apellido" />
+                    <field name="codigo_postal" />
+                </list>
+            </field>
+        </record>
+
+        <!--VISTA
+    EN FORMULARIO-->
+        <record id="pacientes_form" model="ir.ui.view">
+            <field name="name">pacientes.form</field>
+            <field name="model">hospital.pacientes</field>
+            <field name="arch" type="xml">
+                <form>
+
+                    
+                    <group>
+
+
+                        <group>
+                            <separator class="text-muted" string="Datos Personales" />
+                            <field name="nombre" />
+                            <field name="apellido" />
+                            <field name="direccion" />
+                            <field name="poblacion" />
+                            <field name="codigo_postal" />
+                            <field name="telefono" />
+                        </group>
+
+                        <group string="Ingresos">
+                            <field name="dias_ingresado" />
+                            <field name="ingresos_ids" />
+                        </group>
+
+
+                        <!--pestañas-->
+                        <notebook>
+
+                            <page string="Medicos de los ingresos">
+                                <field name="medicos_ids" />
+                            </page>
+
+                        </notebook>
+
+                    </group>
+
+                </form>
+            </field>
+        </record>
+
+
+    </data>
+</odoo>
