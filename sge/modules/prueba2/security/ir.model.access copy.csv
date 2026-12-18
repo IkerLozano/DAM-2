@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_school_estudiante,access_school_estudiante,model_school_estudiante,base.group_user,1,1,1,1
+access_school_curso,access_school_curso,model_school_curso,base.group_user,1,1,1,1
+access_school_asignaturas,access_school_asignaturas,model_school_asignaturas,base.group_user,1,1,1,1
+access_school_notas,access_school_notas,model_school_notas,base.group_user,1,1,1,1

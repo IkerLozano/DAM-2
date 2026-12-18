@@ -13,6 +13,12 @@ class note(models.Model):
     level_subject = fields.Selection(related="subject_id.level")
     student_level = fields.Selection(related="student_id.level")
     note = fields.Integer()
+
+    #restriccion
+    _una_nota = models.Constraint(
+        'unique(subject_id, student_id)',
+        'Este alumno ya tiene una nota en esa asugnatura'
+    )
     
  
 

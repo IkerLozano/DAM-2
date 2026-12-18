@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<odoo>
+    <record id="secretaria" model="res.groups">
+        <field name="name">Secretaria</field>
+        <field name="user_ids" eval="[(4, ref('base.user_admin'))]" />
+        <!--
+            ref('base.user_admin'): hace referencia al usuario administrador de Odoo.
+            Esta línea añade el usuario administrador al grupo Secretaría.
+        -->
+    </record>
+
+
+    <record id="conserje" model="res.groups">
+        <field name="name">Conserje</field>
+        <field name="user_ids" eval="[(4, ref('base.user_admin'))]" />
+    </record>
+</odoo>

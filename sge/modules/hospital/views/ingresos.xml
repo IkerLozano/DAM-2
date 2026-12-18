@@ -26,7 +26,8 @@
 
                     <group>
 
-                        <group string="Datos del ingreso">
+                        <group >
+                            <separator string="Datos del ingreso"/>
                             <field name="num_habitacion" />
                             <field name="cama" />
                             <field name="habitacion_id" domain="[('dispinoble', '=', True)]" />

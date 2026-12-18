@@ -1,0 +1,18 @@
+<odoo>
+  <data>
+
+    <record id="notaPrueba1" model="school.note">
+      <field name="note">3</field>
+      <field name="subject_id" eval='ref("sutudentprimero0")'></field>
+      <field name="subject_id" eval='ref("subjectprimero2")'></field>
+    </record>
+
+     <record id="notaPrueba2" model="school.note">
+      <field name="note">6</field>
+      <field name="subject_id" eval='ref("sutudentprimero1")'></field>
+      <field name="subject_id" eval='ref("subjectprimero3")'></field>
+    </record>
+
+
+  </data>
+</odoo>

@@ -21,6 +21,7 @@ Este es el modulo de prueba
 
     # always loaded
     'data': [
+        'security/groups.xml',
         'security/ir.model.access.csv',
         'views/templates.xml',
         'views/views.xml',
